@@ -1,0 +1,304 @@
+{
+  "vadodara_societies_by_area": {
+    "Alkapuri": [
+      "Alkapuri Society",
+      "Siddharth Annexe",
+      "Niharika Society",
+      "Windsor Plaza Apartments"
+    ],
+    "Akota": [
+      "Akota Gardens",
+      "Shreem Shalini Apartments",
+      "Urmi Society",
+      "Shrenik Park Society"
+    ],
+    "Manjalpur": [
+      "Vraj Vihar Society",
+      "Saraswati Complex",
+      "Tulsidham Society",
+      "Shreyas Society"
+    ],
+    "Karelibaug": [
+      "Ambalal Park",
+      "Sangam Society",
+      "Navjivan Society",
+      "Anmol Nagar"
+    ],
+    "Nizampura": [
+      "Narayan Garden",
+      "Sant Kanwar Ram Colony",
+      "Vrindavan Society",
+      "GIPCL Township"
+    ],
+    "Gotri": [
+      "Yash Complex",
+      "Nilamber Palms",
+      "Samanvay Westfields",
+      "Iscon Heights Apartments"
+    ],
+    "Waghodia Road": [
+      "Vrindavan Township",
+      "Parivar Park Society",
+      "Kaladarshan Society",
+      "Sankalp Bungalows"
+    ],
+    "Ajwa Road": [
+      "Sardar Estate",
+      "Kamlanagar Society",
+      "Ektanagar Society",
+      "Gayatri Nagar Society"
+    ],
+    "Sayajigunj": [
+      "Sayaji Society",
+      "Sarita Vihar Flats",
+      "Meghdoot Society",
+      "Kalyan Society"
+    ],
+    "Fatehgunj": [
+      "Anand Baug Society",
+      "Pratap Baug Society",
+      "Navrang Society",
+      "Sheel Park"
+    ],
+    "Vasna Road": [
+      "Shubham Park Society",
+      "Royal Palms",
+      "Anand Vihar Society",
+      "Sanskriti Township"
+    ],
+    "Old Padra Road (OP Road)": [
+      "Taksh Galaxy Mall Apartments",
+      "Iscon Atria",
+      "Nilamber Triumph",
+      "Shagun Exotica Flats"
+    ],
+    "New VIP Road": [
+      "Khodiyar Nagar Society",
+      "Golden Quadrilateral",
+      "Tulip Bungalows",
+      "Sama-Savli Road link societies"
+    ],
+    "Sama": [
+      "Ishan Park Society",
+      "Rajlaxmi Society",
+      "Sardar Patel Planet Colony",
+      "Abhilasha Society"
+    ],
+    "Harni": [
+      "Darshanam Splendora",
+      "Pushpakunj Society",
+      "Harni Lakeview Apartments",
+      "Sangam Township"
+    ],
+    "Makarpura": [
+      "Makarpura GIDC Staff Colony",
+      "Manek Park Society",
+      "Vrajdham Society",
+      "Air Force Quarters"
+    ],
+    "Tarsali": [
+      "Madhavpura Society",
+      "Shreeji Society",
+      "Shree Hari Township",
+      "Shyamal Residency"
+    ],
+    "Gorwa": [
+      "Alembic Colony",
+      "IOCL Refinery Township",
+      "Lakshmipura Society",
+      "Subhash Chandra Bose Nagar"
+    ],
+    "Subhanpura": [
+      "Vaikunth Society",
+      "Mangaldeep Society",
+      "Samta Flats",
+      "Indra Nagari"
+    ],
+    "Ellora Park": [
+      "Devdeep Society",
+      "Sarabhai Colony",
+      "Gayatri Chambers",
+      "Pushpak Society"
+    ],
+    "Race Course Circle": [
+      "Race Course Towers",
+      "Natraj Township",
+      "Arunoday Society",
+      "Jetco Society"
+    ],
+    "Diwalipura": [
+      "Parijat Flats",
+      "Pancham Flats",
+      "Diwalipura Society",
+      "Judges Bungalows"
+    ],
+    "Pratapnagar": [
+      "Pratapnagar Railway Colony",
+      "Surya Nagar",
+      "Jay Bharat Society",
+      "Dabhoi Road Colonies"
+    ],
+    "Atladara": [
+      "Sun City Township",
+      "Kalpvruksh Apartments",
+      "Shivalay Residency",
+      "Bill-Atladara Road Bungalows"
+    ],
+    "Bhayli": [
+      "Earth Icon Apartments",
+      "Nilamber Grandeur",
+      "Samanvay Sapphire",
+      "Narayan Greens"
+    ],
+    "Sevasi": [
+      "Nilamber County Villas",
+      "Greenwoods",
+      "Sanskruti Bungalows",
+      "Springs Club Houses"
+    ],
+    "Kalali": [
+      "Manek Park",
+      "Shreeji Baug",
+      "Vraj Darshan Society",
+      "Shaligram Lakeview"
+    ],
+    "Chhani Jakat Naka": [
+      "Chhani TP-13 Schemes",
+      "Patel's Neighbourhood",
+      "Vikramnagar Colony",
+      "New Sama Road Colonies"
+    ],
+    "Raopura": [
+      "Nagarwada Pol",
+      "Ghadiali Pol",
+      "Kansara Pol",
+      "Raopura Main Road Quarters"
+    ],
+    "Mandvi": [
+      "Mandvi ni Pol",
+      "Madanzampa ni Pol",
+      "Timba Pol",
+      "Luhar Pol"
+    ],
+    "Dandia Bazar": [
+      "Brahman ni Pol",
+      "Jain Derasar Pol",
+      "Bajwada",
+      "Madanzampa Road Societies"
+    ],
+    "Pratapgunj": [
+      "Professors Colony",
+      "Rosary School Quarters",
+      "Kirti Mandir Staff Colony",
+      "Sayaji Baug Colony"
+    ],
+    "Navapura": [
+      "Anandpura",
+      "Joshi Mohalla",
+      "Navapura-Fuletra Road Colonies",
+      "Kharivav Road Societies"
+    ],
+    "Warasiya": [
+      "Santoshi Nagar",
+      "Sardar Baug Colony",
+      "Navneet Park Society",
+      "Swaminarayan Nagar"
+    ],
+    "Sun Pharma Road": [
+      "Atlantis K-10 Apartments",
+      "Fortune Exotica",
+      "Sun City Residency",
+      "Akshar Pavilion"
+    ],
+    "Genda Circle": [
+      "Anurag Society",
+      "Muktidan Society",
+      "Mayfair Complex",
+      "Vithal Kunj Society"
+    ],
+    "Jetalpur": [
+      "Manish Nagar",
+      "Kashi Vishwanath Colony",
+      "Alankar Society",
+      "Natraj Society"
+    ],
+    "Akshar Chowk": [
+      "Vishwa Complex",
+      "Nalinee Park Society",
+      "Shagun Apartments",
+      "Akshar Vatika"
+    ],
+    "Amit Nagar Circle": [
+      "Shreeji Flats",
+      "Raneshwar Society",
+      "Chanakyapuri Society",
+      "Shantiniketan"
+    ],
+    "Mujmahuda": [
+      "Swaminarayan Nagar",
+      "Sarthi Bungalows",
+      "Bhavik Society",
+      "D-Mart Road Apartments"
+    ],
+    "Padra": [
+      "Jawahar Nagar",
+      "Dabhasa Road Societies",
+      "Gayatri Society",
+      "Mahadev Nagar"
+    ],
+    "Por": [
+      "Por GIDC Residential Colony",
+      "Vrajbhumi Township",
+      "Ramangamdi Societies",
+      "NH-48 Service Road Colonies"
+    ],
+    "Bill": [
+      "Bill Gamdi Societies",
+      "Canal Road Farmhouses",
+      "Shivalik Residency",
+      "Near Atladara Link Road Projects"
+    ],
+    "Dashrath": [
+      "GSFC Nagar",
+      "Fertilizer Nagar",
+      "Dashrath Village Societies",
+      "GNFC Township Area"
+    ],
+    "Bajwa": [
+      "Bajwa Village Societies",
+      "Karachiya Staff Colony",
+      "Refinery Road Residential Area",
+      "Asoj Road Colonies"
+    ],
+    "Vemali": [
+      "Vemali TP-1 Residential Schemes",
+      "Swagat City",
+      "Sama-Savli Link Road Societies",
+      "New Era School Area Colony"
+    ],
+    "Baranpura": [
+      "Baranpura Police Line",
+      "Goya Gate Society",
+      "Salatwada Pol",
+      "Fatehpura Colonies"
+    ],
+    "Koyali": [
+      "Indian Oil Township (Jawaharnagar)",
+      "Sardar Nagar Colony",
+      "SPG Gujarat Residential Quarters",
+      "Koyali Village Colonies"
+    ],
+    "Undera": [
+      "Undera-Koyli Road Projects",
+      "Near Bhayli New Schemes",
+      "Undera Village Society",
+      "Sahajanand Residency"
+    ],
+    "Chhani": [
+      "Chhani Gaam Colonies",
+      "New Sama Road Link Societies",
+      "TP-13 Residential Projects",
+      "Near Narayan Greens"
+    ]
+  }
+}
